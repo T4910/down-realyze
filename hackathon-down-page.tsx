@@ -35,7 +35,7 @@ export default function Component() {
 
             <p className="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
               Our AI-powered real estate platform is currently undergoing maintenance. We're working hard to get
-              everything back up and running soon.
+              everything back up and running soon. You can check out our <a className="underline cursor-pointer hover:text-purple-100" href="https://youtu.be/GgbcCl3ACGs">demo here</a>
             </p>
           </div>
 
@@ -45,7 +45,7 @@ export default function Component() {
             <div className="space-y-3 text-gray-300">
               <div className="flex items-center gap-3">
                 <div className="w-2 h-2 bg-orange-400 rounded-full"></div>
-                <span>Systems down due to limited OpenAI credits</span>
+                <span>Systems down due to limited OpenAI & Bright data credits</span>
               </div>
               <div className="flex items-center gap-3">
                 <div className="w-2 h-2 bg-purple-400 rounded-full"></div>
@@ -53,7 +53,7 @@ export default function Component() {
               </div>
               <div className="flex items-center gap-3">
                 <div className="w-2 h-2 bg-blue-400 rounded-full"></div>
-                <span>Database optimization</span>
+                <span>System Architecture optimization</span>
               </div>
             </div>
           </div>
@@ -73,7 +73,7 @@ export default function Component() {
                 className="border-purple-400 text-purple-400 hover:bg-purple-400 hover:text-white px-8 py-3 rounded-lg font-medium text-lg bg-transparent"
               >
                 <Mail className="w-5 h-5 mr-2" />
-                Get Notified
+                Message us
               </Button>
             </a>
           </div>
