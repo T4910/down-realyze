@@ -2,13 +2,13 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Realyze – Real-Time Real Estate Property Finder',
+  title: 'Realyze, real-time property listings',
   description:
-    'Stay ahead in the real estate market with Realyze, offering real-time updates on property listings to streamline your search for the perfect home or investment.',
+    'Realyze shows real estate listings as they update.',
   openGraph: {
-    title: 'Realyze – Real-Time Real Estate Property Finder',
+    title: 'Realyze, real-time property listings',
     description:
-      'Stay ahead in the real estate market with Realyze, offering real-time updates on property listings to streamline your search for the perfect home or investment.',
+      'Realyze shows real estate listings as they update.',
     type: 'website',
     url: 'https://realyze.floo.com.ng', // replace with actual URL
     siteName: 'Realyze',
