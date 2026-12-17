@@ -2,13 +2,13 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Realyze, real-time property listings',
+  title: 'Realyze | Experimental website now live',
   description:
-    'Realyze shows real estate listings as they update.',
+    'The new experimental Realyze is live. Try it at realyze.codej.studio, watch the original demo, and explore the source on GitHub.',
   openGraph: {
-    title: 'Realyze, real-time property listings',
+    title: 'Realyze | Experimental website now live',
     description:
-      'Realyze shows real estate listings as they update.',
+      'The new experimental Realyze is live. Try it at realyze.codej.studio, watch the original demo, and explore the source on GitHub.',
     type: 'website',
     url: 'https://realyze.floo.com.ng', // replace with actual URL
     siteName: 'Realyze',

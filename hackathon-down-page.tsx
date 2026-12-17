@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button"
+import { CurrentYear } from "@/components/current-year"
 import { Home, ArrowUpRight } from "lucide-react"
 
 export default function Component() {
@@ -14,14 +15,14 @@ export default function Component() {
       <main className="mx-auto w-full max-w-2xl flex-1 px-6 pb-20 md:pb-28">
         <p className="flex items-center gap-2 text-sm text-purple-300">
           <span className="h-1.5 w-1.5 rounded-full bg-purple-400" />
-          Offline
+          Experimental release
         </p>
 
-        <h1 className="mt-4 text-4xl md:text-5xl font-semibold tracking-tight text-white">Realyze is down for now</h1>
+        <h1 className="mt-4 text-4xl md:text-5xl font-semibold tracking-tight text-white">The experimental Realyze is live</h1>
 
         <p className="mt-5 text-lg leading-relaxed">
-          Realyze started as a hackathon project. It searched live property listings with OpenAI and Bright Data, and
-          the credits for both have run out. You can still watch the demo.
+          Realyze started as a hackathon project. It searched live property listings with OpenAI and Bright Data.
+          The original version is offline because its credits ran out.
         </p>
 
         <div className="mt-8 flex flex-col sm:flex-row gap-3">
@@ -39,26 +40,51 @@ export default function Component() {
         </div>
 
         <section className="mt-20 border-t border-white/10 pt-10">
-          <h2 className="text-white font-medium">What's next</h2>
+          <h2 className="text-white font-medium">Try the experimental website</h2>
           <p className="mt-3 leading-relaxed">
-            We're rebuilding Realyze from scratch on a new architecture. You'll choose how searches get their AI and
-            their listing data.
+            Try the experimental release at realyze.codej.studio.
           </p>
-          <dl className="mt-8 space-y-6">
-            <div>
-              <dt className="text-sm text-purple-300">AI</dt>
-              <dd className="mt-1 leading-relaxed">
-                Add your own AI provider API key, or sign in with your AI provider account. You can also pay to use AI
-                through Realyze.
-              </dd>
+          <a
+            href="https://realyze.codej.studio"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-5 inline-flex items-center gap-1 rounded-md bg-purple-700 px-5 py-2 text-sm font-medium text-white hover:bg-purple-600"
+          >
+            Try Realyze
+            <ArrowUpRight className="h-4 w-4" />
+          </a>
+          <div className="mt-8">
+            <h3 className="text-sm font-medium text-white">Source code on GitHub</h3>
+            <div className="mt-3 flex flex-col items-start gap-3 sm:flex-row sm:flex-wrap sm:gap-x-6">
+              <a
+                href="https://github.com/t4910/realyze"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-sm text-purple-300 hover:text-purple-200"
+              >
+                Original Realyze repository
+                <ArrowUpRight className="h-4 w-4" />
+              </a>
+              <a
+                href="https://github.com/T4910/new-realyze-prototype"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-sm text-purple-300 hover:text-purple-200"
+              >
+                Experimental Realyze repository
+                <ArrowUpRight className="h-4 w-4" />
+              </a>
+              <a
+                href="https://github.com/T4910/down-realyze"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-sm text-purple-300 hover:text-purple-200"
+              >
+                This website's repository
+                <ArrowUpRight className="h-4 w-4" />
+              </a>
             </div>
-            <div>
-              <dt className="text-sm text-purple-300">Scraping</dt>
-              <dd className="mt-1 leading-relaxed">
-                Add your own key for Bright Data or another scraping provider, or pay to use our own scraper.
-              </dd>
-            </div>
-          </dl>
+          </div>
         </section>
 
         <section className="mt-16 border-t border-white/10 pt-10">
@@ -79,7 +105,9 @@ export default function Component() {
         </section>
       </main>
 
-      <footer className="px-6 py-10 text-center text-sm text-zinc-600">&copy; 2025 Realyze, by the Floo team</footer>
+      <footer className="px-6 py-10 text-center text-sm text-zinc-600">
+        &copy; <CurrentYear initialYear={new Date().getFullYear()} /> Realyze, by the Floo team
+      </footer>
     </div>
   )
 }
